@@ -17,4 +17,15 @@ Note : เพื่อให้ง่ายในการติดตั้ง 
 
 * PyEZ  เป็น library ที่ให้เราสามารถใช้คำสั่ง `Junos Command` ในการทำงานในรูปแบบ Automation ได้ง่ายๆ โดยใช้งานผ่าน Python ได้
 
-    `pip install junos-eznc`
+    `pip install junos-eznc` 
+
+
+***
+
+### การเขียน Python  
+
+
+
+> * Note : เรื่องสำคัณในการเขียน python นอกเหนือจากพวกไวยกรณ์และโครงสร้างทางภาษาแล้ว Indentation หรือ การ tab ก็เป็นสิ่งที่ขาดไม่ได้  
+Indentation เป็นบล็อกที่แสดงให้เห็นว่าในบล็อกนั้นมีคำสั่งย่อยๆ อะไรบ้างที่ทำงานภายใต้บล็อกนั้น เทียบได้กับ { } ในภาษาอื่น  
+โดยปกติแล้วตัว indentation จะใช้การเคาะ space bar 4 ครั้ง หรือใน IDE ที่มีการใช้ Indentation ของ python ที่ถูกต้องก็มีโปรแกรม sublime, Visual Studio Code เป็นต้น 
