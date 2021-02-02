@@ -11,4 +11,17 @@
 
 เวลาเรียกใช้ function  
 
-    sendMessage("Hello world")
+    sendMessage("Hello world")  
+
+ตัวอย่าง ฟังก์ชั่นการบวกตัวเลข 
+
+    def add_numbers(i1, i2):  
+      return i1 + i2  
+
+การเรียกใช้ function  
+
+    print(add_numbers(5,7))  
+
+ผลลัพธ์  
+
+    12
