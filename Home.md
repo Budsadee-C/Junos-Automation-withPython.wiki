@@ -7,7 +7,12 @@
 ### Network Automation ทำงานอย่างไร 
 > * เมื่อต้องการทำ automation หรือ เกิดเหตุขัดข้องกับระบบเครือข่าย ผู้ดูแลระบบหรือวิศวกรเครือข่ายสามารถควบคุมการทำงานของระบบ network ได้โดยระยะไกลผ่านระบบ NMS ที่มีหน้าต่าง GUI ได้ หรือ จะรันผ่าน Script ที่ถูกเขียนขึ้นมาให้ควบคุมการทำงานของอุปกรณ์ (พวก command-line ต่างๆ ) 
 
-> *
+<img src="https://www.juniper.net/assets/img/products/product-overview/contrail-healthbot.png" height="400">
+
+ภาพตัวอย่างด้านบนคือ Healthbot ซึ่งเป็นระบบ NMS ระบบหนึ่งที่ช่วยในการทำงานด้าน Automation  
+
+***
+
 
 
 
