@@ -1,0 +1,39 @@
+### input ฟังก์ชั่น  
+  * ในบางการทำงานต้องมีการรับค่าข้อมูลมาจากผู้ใช้งานโดยผ่าน Keyboard ฟังก์ชั่นที่ใช้ในการเรียกการรับค่าข้อมูลจากผู้ใช้ทางหน้า คือ `input` และประเภทของข้อมูลที่รับเข้ามานั้น ไม่ว่าค่าที่รับเข้ามาจะเป็นตัวเลขล้วนหมดเลยก็ตาม จะจัดอยู่ในรูปแบบ String ดังนั้นก่อนการนำไปใช้ต้องมีการ Covert/Casting Type ก่อน  
+
+Syntax >> `ตัวแปรที่มารับค่า = input("ข้อความที่จะปรากฏบนหน้าจอ")`  
+
+ตัวอย่าง  
+
+    name = input("What's your name? ")  
+    print("Nice to meet you " + name + "!")  
+    age = input("Your age? ")  
+    print("So, you are already " + age + " years old, " + name + "!")   
+
+ผลลัพธ์  
+
+    What's your name? Melisa  
+    Nice to meet you Melisa!  
+    So, you are already 26 years old, Melisa!  
+
+ * Note : function ที่ใช้ดูชนิดของตัวแปรใช้คำสั่ง `type(ตัวแปร)`  
+
+***
+
+
+### Convert / Casting type  
+>  คือการกำหนดหรือเปลี่ยนชนิดของข้อมูลที่จัดเก็บ โดยส่วนใหญ่แล้ว  
+>  * int()   
+>  * float()  
+>  * str()  
+ 
+  * Note : เราสามารถ convert string -> int/float/oct/hex ได้ `แต่เราไม่สามารถ convert จาก type อื่นไปหา type อื่นได้`  
+  เช่น ไม่สามารถ covert int -> float หรือ float -> int  
+
+ตัวอย่าง  
+
+    a = "53" #เป็นตัวแปรชนิด String  
+    a = int(a) # เปลี่ยนชนิดตัวแปรเป็น integer   
+    b = int("0x12F", base=16) # คำสั่งนี้ต้องการแปลงจากฐาน 16 เป็นฐาน 10  
+
+Note :`0x` เป็น prefix ที่บอกว่าค่าข้อมูลนีจัดอยู่ในรูปฐาน 16 ส่วน ถ้ามี `0o` นำหน้าค่าตัวเลขจะเป็นฐาน 8  
