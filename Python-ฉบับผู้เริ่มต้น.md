@@ -28,7 +28,8 @@ Note : เพื่อให้ง่ายในการติดตั้ง 
   * [Python และ JSON](https://github.com/Budsadee-C/Junos-Automation-withPython/wiki/Python-%E0%B8%81%E0%B8%B1%E0%B8%9A-JSON)  
   * [If..Elif..Else](https://github.com/Budsadee-C/Junos-Automation-withPython/wiki/If...Elif..Else)  
   * [Loop](https://github.com/Budsadee-C/Junos-Automation-withPython/wiki/Loop)  
-  * [Break](https://github.com/Budsadee-C/Junos-Automation-withPython/wiki/break) 
+  * [Break](https://github.com/Budsadee-C/Junos-Automation-withPython/wiki/break)  
+  * [Function](https://github.com/Budsadee-C/Junos-Automation-withPython/wiki/Function) 
 
 
 
