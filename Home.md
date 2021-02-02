@@ -15,8 +15,12 @@
 ### ภาษาที่ใช้ในการเขียน Script สำหรับการทำ Automation 
 > * ใน git นี้จะใช้ภาษา Python และ junosPyEz เป็น library ในการเขียน script การเชื่อมต่อกับ Junos Virtual Devices 
 > * Python ฉบับเริ่มต้น เรียนรู้ได้ [ที่นี่](https://github.com/Budsadee-C/Junos-Automation-withPython/wiki/Python-%E0%B8%89%E0%B8%9A%E0%B8%B1%E0%B8%9A%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B9%80%E0%B8%A3%E0%B8%B4%E0%B9%88%E0%B8%A1%E0%B8%95%E0%B9%89%E0%B8%99) 
-> * JunosPyEz ฉบับเริ่มต้น เรียนรู้ได้ [ที่นี่](https://github.com/Budsadee-C/Junos-Automation-withPython/wiki/JunosPyEz)
+> * JunosPyEz ฉบับเริ่มต้น เรียนรู้ได้ [ที่นี่](https://github.com/Budsadee-C/Junos-Automation-withPython/wiki/JunosPyEz)  
 
+
+***
+
+ * ตัวอย่างการทำ automation คลิก ที่นี่
 
 
 
