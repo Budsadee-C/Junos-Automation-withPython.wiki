@@ -25,6 +25,7 @@ Note : เพื่อให้ง่ายในการติดตั้ง 
 ### ไวยกรณ์ภาษา Python  
   * [ตัวแปรในภาษา Python](https://github.com/Budsadee-C/Junos-Automation-withPython/wiki/%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%A0%E0%B8%97%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%95%E0%B8%B1%E0%B8%A7%E0%B9%81%E0%B8%9B%E0%B8%A3)  
   * [Operator ที่ควรรู้](https://github.com/Budsadee-C/Junos-Automation-withPython/wiki/Operators-%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%84%E0%B8%A7%E0%B8%A3%E0%B8%A3%E0%B8%B9%E0%B9%89)  
+  * [การรับค่าจาก Keyboard (Input Function)](https://github.com/Budsadee-C/Junos-Automation-withPython/wiki/%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%A3%E0%B8%B1%E0%B8%9A%E0%B8%84%E0%B9%88%E0%B8%B2%E0%B8%88%E0%B8%B2%E0%B8%81-Keyboard-(Input-Function))  
   * [Python และ JSON](https://github.com/Budsadee-C/Junos-Automation-withPython/wiki/Python-%E0%B8%81%E0%B8%B1%E0%B8%9A-JSON)  
   * [If..Elif..Else](https://github.com/Budsadee-C/Junos-Automation-withPython/wiki/If...Elif..Else)  
   * [Loop](https://github.com/Budsadee-C/Junos-Automation-withPython/wiki/Loop)  
