@@ -1,4 +1,4 @@
-Operator นั้นแบ่งได้ออกเป็น 7 ปรเภทคือ  
+Operator นั้นแบ่งได้ออกเป็น 5 ปรเภทคือ  
   * Arithmetic Operators จะใช้กับตัวแปรที่มีชนิดข้อมูลเป็นตัวเลขเท่านั้น  
   <img src="https://i.imgur.com/PVOe4o9.jpg" height="300">  
 
@@ -16,4 +16,9 @@ Operator นั้นแบ่งได้ออกเป็น 7 ปรเภ�
 ***
 
   * Logical Operators เป็น operator ที่ใช้กับตัวแปรแบบมีเงื่อไข  
-  <img src="https://studyopedia.com/wp-content/uploads/2020/07/Python-Logical-Operators.png" height="150">
+  <img src="https://studyopedia.com/wp-content/uploads/2020/07/Python-Logical-Operators.png" height="150">  
+
+
+***
+
+  * Bitwise Operators
