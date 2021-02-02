@@ -6,7 +6,7 @@
 Note : เพื่อให้ง่ายในการติดตั้ง library ต่างๆ เราจะใช้ pip ดังนั้นต้อง [ติดตั้ง pip](https://stackpython.medium.com/%E0%B9%83%E0%B8%8A%E0%B9%89-pip-%E0%B8%95%E0%B8%B4%E0%B8%94%E0%B8%95%E0%B8%B1%E0%B9%89%E0%B8%87-packages-%E0%B9%83%E0%B8%99-python-8a466590a682)
 
 ***
-### การติดตั้ง Library / Package  
+### การติดตั้ง Library / Package สำหรับการทำ automation ภายใน git นี้    
 * PyYaml เป็น library ที่เมื่อติดตั้งและทำการ import ไปใช้งานทำให้สามารถใช้ข้อมูลในรูปแบบ yaml ใน python ได้ ติดตั้งโดยใช้คำสั่ง  
 
     `pip install PyYAML ` 
@@ -15,6 +15,6 @@ Note : เพื่อให้ง่ายในการติดตั้ง 
 
     `pip install Jinja2`  
 
-* PyEZ  
+* PyEZ  เป็น library ที่ให้เราสามารถใช้คำสั่ง `Junos Command` ในการทำงานในรูปแบบ Automation ได้ง่ายๆ โดยใช้งานผ่าน Python ได้
 
     `pip install junos-eznc`
