@@ -11,7 +11,13 @@
 
 ภาพตัวอย่างด้านบนคือ Healthbot ซึ่งเป็นระบบ NMS ระบบหนึ่งที่ช่วยในการทำงานด้าน Automation  
 
-***
+***  
+### ภาษาที่ใช้ในการเขียน Script สำหรับการทำ Automation 
+> * ใน git นี้จะใช้ภาษา Python และ junos-eznc เป็น library ในการเขียน script การเชื่อมต่อกับ Junos Virtual Devices 
+
+Python ฉบับเริ่มต้น เรียนรู้ได้ ที่นี่  
+JunosPyEz ฉบับเริ่มต้น เรียนรู้ได้ ที่นี่
+
 
 
 
