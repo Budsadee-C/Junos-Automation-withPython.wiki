@@ -7,8 +7,11 @@
 
 ### การ import คลาส Device  
 
-    from jnpr.junos import Device  
+    from jnpr.junos import Device 
 
+
+***
+ 
 ### ขั้นตอนในการเขียนการเชื่อมต่อ  
   1. ทำการ import คลาสต่างๆที่ต้องการใช้ อาทิ `Device`, `sys`, `ConnectError`, `getpass` เป็นต้น  
 
@@ -115,4 +118,4 @@
 
 ***  
 
-สามารถศึกษาการเชื่อมต่ออุปกรณ์โดยผ่าน mode `อื่นๆ` ได้ [ที่นี่](https://www.juniper.net/documentation/en_US/junos-pyez/topics/topic-map/junos-pyez-authentication.html)
+สามารถศึกษาการเชื่อมต่ออุปกรณ์โดยผ่าน `mode` อื่นๆ ได้ [ที่นี่](https://www.juniper.net/documentation/en_US/junos-pyez/topics/topic-map/junos-pyez-authentication.html)
