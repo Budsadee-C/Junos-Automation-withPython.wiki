@@ -1,7 +1,12 @@
 ### ตัวอย่างการทำ automation  
   * [่Juniper vLabs](https://jlabs.juniper.net/vlabs/) โดยเลือกหัวข้อ `Automation` และ `PyEZ for Junos-Automation and Programmability`  
   * [NRE Labs](https://labs.networkreliability.engineering)
-  * จำลอง Virtual device ผ่านโปรแกรม GNS3 client ซึ่งใน git นี้จะใช้วิธีนี้
+  * จำลอง Virtual device ผ่านโปรแกรม GNS3 client ซึ่งใน git นี้จะใช้วิธีนี้  
+
+### ลักษณะของการทำ automation ในตัวอย่างนี้คือ  
+
+  * เมื่อ interfaces ของอุปกรณ์เกิดการ disable  
+  * ให้ทำการ enable ตัว interfaces ขึ้นอย่างอัตโนมัติ หลังจากนั้นให้ส่งข้อความไปบอกผู้ใช้ว่า interfaces ได้รับการแก้ไขแล้ว
 
 Note: ในการทำตัวอย่าง automation ในครั้งนี้ได้ใช้ Healthbot เป็น NMS 
 
