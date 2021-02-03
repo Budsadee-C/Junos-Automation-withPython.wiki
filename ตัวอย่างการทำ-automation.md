@@ -28,4 +28,6 @@ Note: ในการทำตัวอย่าง automation ในครั�
 
 ***
 
-### ภาพประกอบ
+### ภาพประกอบ  
+
+<img src="https://github.com/Budsadee-C/Junos-Automation-withPython/blob/master/images/145902818_424777738730387_7423399523481236347_n.jpg" height="500">
