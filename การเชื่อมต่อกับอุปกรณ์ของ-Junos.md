@@ -68,6 +68,10 @@
             'up_time': '25 days, 8 hours, 23 minutes, 55 seconds'},  
     ...  
 
+
+***  
+
+
 ตัวอย่างการเชื่อมต่อโดยผ่าน SSH  
 
     import sys  
@@ -106,4 +110,9 @@
       print (err)  
       sys.exit(1)  
     print (dev.facts)  
-    dev.close()
+    dev.close()  
+
+
+***  
+
+สามารถศึกษาการเชื่อมต่ออุปกรณ์โดยผ่าน mode `อื่นๆ` ได้ [ที่นี่](https://www.juniper.net/documentation/en_US/junos-pyez/topics/topic-map/junos-pyez-authentication.html)
