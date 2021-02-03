@@ -20,7 +20,7 @@
 
 ***
 
- * ตัวอย่างการทำ automation คลิก ที่นี่
+ * ตัวอย่างการทำ automation คลิก [ที่นี่](https://github.com/Budsadee-C/Junos-Automation-withPython/wiki/%E0%B8%95%E0%B8%B1%E0%B8%A7%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%97%E0%B8%B3-automation)
 
 
 
