@@ -25,4 +25,6 @@
 
 >  * [การเชื่อมต่อกับอุปกรณ์ของ Junos](https://github.com/Budsadee-C/Junos-Automation-withPython/wiki/%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%A1%E0%B8%95%E0%B9%88%E0%B8%AD%E0%B8%81%E0%B8%B1%E0%B8%9A%E0%B8%AD%E0%B8%B8%E0%B8%9B%E0%B8%81%E0%B8%A3%E0%B8%93%E0%B9%8C%E0%B8%82%E0%B8%AD%E0%B8%87-Junos)
 >  * [วิธีการเข้าใช้ Shell โดยใช้ JunosPyEz](https://github.com/Budsadee-C/Junos-Automation-withPython/wiki/%E0%B8%A7%E0%B8%B4%E0%B8%98%E0%B8%B5%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B8%96%E0%B8%B6%E0%B8%87-Shell-%E0%B9%82%E0%B8%94%E0%B8%A2%E0%B9%83%E0%B8%8A%E0%B9%89-JunosPyEZ)  
->  * 
+>  *  
+
+สามารถศึกษา JunosPyEz เพิ่มเติมได้ [ที่นี่](https://www.juniper.net/documentation/en_US/junos-pyez/topics/task/program/junos-pyez-rpcs-executing.html) 
