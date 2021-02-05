@@ -3,7 +3,7 @@
     เช่น `'{"name": "Kate", "pet": {"dog": "Corgi", "cat": "Persian"}}' ` 
 
 
-โดยประเภทข้อมูลที่ `json` เก็บได้มีดังนี้  
+โดยชนิดข้อมูลที่ `json` เก็บได้มีดังนี้  
 > * String  
 > * Number  
 > * Object(Json object)  
