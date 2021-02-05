@@ -1,12 +1,14 @@
 ### Python 
-> * คือภาษาคอมพิวเตอร์ระดับสูงที่ถูกออกแบบมาให้เป็นภาษา Script ที่อ่านง่าย และตัดความซับซ้อนของโครงสร้างและไวยกรณ์ทางภาษา อาทิเช่น การประกาศตัวแปร ไม่จำเป็นต้องประกาศชนิดของตัวแปร เป็นต้น และในการแปลชุดคำสั่งของ Python จะเป็นแบบ Interpreter หรือแปลทีละประโยคคำสั่ง 
-> * [ดาวน์โหลด Python](https://www.python.org/downloads/) 
-> * ติดตั้งบน OS [Mac](https://www.digitalocean.com/community/tutorials/how-to-install-python-3-and-set-up-a-local-programming-environment-on-macos) / [Window 10](https://phoenixnap.com/kb/how-to-install-python-3-windows) / [Ubuntu](https://phoenixnap.com/kb/how-to-install-python-3-ubuntu)  
+  * คือภาษาคอมพิวเตอร์ระดับสูงที่ถูกออกแบบมาให้เป็นภาษา Script ที่อ่านง่าย และตัดความซับซ้อนของโครงสร้างและไวยกรณ์ทางภาษา อาทิเช่น การประกาศตัวแปร ไม่จำเป็นต้องประกาศชนิดของตัวแปร เป็นต้น และในการแปลชุดคำสั่งของ Python จะเป็นแบบ Interpreter หรือแปลทีละประโยคคำสั่ง  
+
+### ดาวน์โหลดและการติดตั้ง Python
+  * [ดาวน์โหลด Python](https://www.python.org/downloads/) 
+  * ติดตั้งบน OS [Mac](https://www.digitalocean.com/community/tutorials/how-to-install-python-3-and-set-up-a-local-programming-environment-on-macos) / [Window 10](https://phoenixnap.com/kb/how-to-install-python-3-windows) / [Ubuntu](https://phoenixnap.com/kb/how-to-install-python-3-ubuntu)  
 
 Note : เพื่อให้ง่ายในการติดตั้ง library ต่างๆ เราจะใช้ pip ดังนั้นต้อง [ติดตั้ง pip](https://stackpython.medium.com/%E0%B9%83%E0%B8%8A%E0%B9%89-pip-%E0%B8%95%E0%B8%B4%E0%B8%94%E0%B8%95%E0%B8%B1%E0%B9%89%E0%B8%87-packages-%E0%B9%83%E0%B8%99-python-8a466590a682)
 
 ***
-### การติดตั้ง Library / Package สำหรับการทำ automation ภายใน git นี้    
+### การติดตั้ง library หรือ Package สำหรับการทำ automation จะใช้ library ดังต่อไปนี้    
 * PyYaml เป็น library ที่เมื่อติดตั้งและทำการ import ไปใช้งานทำให้สามารถใช้ข้อมูลในรูปแบบ yaml ใน python ได้ ติดตั้งโดยใช้คำสั่ง  
 
     `pip install PyYAML ` 
