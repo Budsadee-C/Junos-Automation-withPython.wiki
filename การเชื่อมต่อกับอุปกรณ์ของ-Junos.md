@@ -118,4 +118,5 @@
 
 ***  
 
-สามารถศึกษาการเชื่อมต่ออุปกรณ์โดยผ่าน `mode` อื่นๆ ได้ [ที่นี่](https://www.juniper.net/documentation/en_US/junos-pyez/topics/topic-map/junos-pyez-authentication.html)
+  * [ศึกษาการเชื่อมต่ออุปกรณ์โดยผ่าน `mode` อื่นๆ](https://www.juniper.net/documentation/en_US/junos-pyez/topics/topic-map/junos-pyez-authentication.html)  
+  * [ย้อนกลับไปหน้า JunosPyEz](https://github.com/Budsadee-C/Junos-Automation-withPython/wiki/JunosPyEz)
