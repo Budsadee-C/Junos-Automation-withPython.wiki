@@ -1,13 +1,19 @@
-### JunosPyEz  
-  * เป็น Microframework หรือ library ตัวหนึ่งของ Python  
-  * ที่ถูกสร้างขึ้นมาเพือให้ Python สามารถใช้งานคำสั่ง junos ในการทำ automation กับอุปกรณ์ของ Juniper (อุปกรณ์ Junos) ได้  
-  * JunosPyEz มีความสามารถในการเชื่อมต่อโดยตรงกับอุปกรณ์ทีติดตั้ง JunosOS โดยผ่านทาง serial console, telnet, NETCONF โดยผ่าน SSH  
-    ดังนั้นต้องมีการ Configuration สามารถศึกษาการ Setting ได้จาก [ที่นี่](https://www.juniper.net/documentation/en_US/junos-pyez/topics/task/installation/junos-pyez-client-configuring.html)
-
+### Overview  
+  1. JunosPyEz คืออะไร
+  2. การติดตั้ง JunosPyEz ทำอย่างไร  
+  3. เริ่มต้นการใช้งาน JunosPyEz  
 
 ***
 
-### ในการติดตั้ง JunosPyEz   
+### JunosPyEz คืออะไร    
+  * เป็น Microframework หรือ library ตัวหนึ่งของ Python  
+  * ที่ถูกสร้างขึ้นมาเพือให้ Python สามารถใช้งานคำสั่ง junos ในการทำ automation กับอุปกรณ์ของ Juniper (อุปกรณ์ Junos) ได้  
+  * JunosPyEz มีความสามารถในการเชื่อมต่อโดยตรงกับอุปกรณ์ทีติดตั้ง JunosOS โดยผ่านทาง serial console, telnet, NETCONF โดยผ่าน SSH  
+    ดังนั้นต้องมีการ Configuration ศึกษาการ Setting ได้จาก [ที่นี่](https://www.juniper.net/documentation/en_US/junos-pyez/topics/task/installation/junos-pyez-client-configuring.html)
+
+***
+
+### การติดตั้ง JunosPyEz ทำอย่างไร  
 
   * จำเป็นต้องติดตั้ง Python ก่อน โดยเวอร์ชั่นของ Python ที่ขอแนะนำคือ Python 3.5 ขึ้นไป  
   * ติดตั้ง pip ซึ่งเป็น package ในการจัดการกับ package/library ทั้งหลายของ Python  
@@ -17,7 +23,6 @@
 ตัวอย่างการติดตั้ง  
 
     pip install junos-eznc  
-
 
 ***  
 
