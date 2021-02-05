@@ -13,13 +13,13 @@
 
   4. ต่ออุปกรณ์ Junos กับเครื่อง client ผ่านทางสาย serial console หรือใช้อุปกรณ์ junos ในรูปแบบ Virtual Device ผ่านทาง [GNS3](https://gns3.com/)  
 
-     ในที่นี้จะใช้ vMX19.1R1.6 
+     ในที่นี้จะใช้ virtual device ของทาง Juniper รุ่น vMX19.1R1.6 และลง GNS3 บน Server
   
    <img src="https://github.com/Budsadee-C/Junos-Automation-withPython/blob/master/images/example.png?raw=true" height="400">  
 
   5. ทำการ set NETCONF ในตัวอุปกรณ์ Junos รวมถึง virtual device ด้วยคำสั่ง `set netconf ssh` จากนั้นก็ `commit` 
 
-  6. 
+  6. ทำการ set IP address ให้กับ interface ที่ต่อกับสาย console หรือ interface ที่ต่อกับ clound ใน GNS3
 
      
 
