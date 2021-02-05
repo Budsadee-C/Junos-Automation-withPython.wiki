@@ -37,4 +37,7 @@
       cu.commit()  
     dev.close()  
 
-   สามารถศึกษาการ configuration เพิ่มเติมได้ [ที่นี่](https://www.juniper.net/documentation/en_US/junos-pyez/topics/task/program/junos-pyez-program-configuration-retrieving.html)
+***
+
+   * [ศึกษาการ configuration เพิ่มเติม](https://www.juniper.net/documentation/en_US/junos-pyez/topics/task/program/junos-pyez-program-configuration-retrieving.html)
+   * [ย้อนกลับไปหน้า JunosPyEz](https://github.com/Budsadee-C/Junos-Automation-withPython/wiki/JunosPyEz)
