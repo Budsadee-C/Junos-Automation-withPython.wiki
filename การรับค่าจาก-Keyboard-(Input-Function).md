@@ -3,7 +3,7 @@
 
 Syntax >> `ตัวแปรที่มารับค่า = input("ข้อความที่จะปรากฏบนหน้าจอ")`  
 
-ตัวอย่าง  
+### ตัวอย่างการรับค่าจากทางหน้าจอ ผ่านคำสั่ง `input  `
 
     name = input("What's your name? ")  
     print("Nice to meet you " + name + "!")  
@@ -20,7 +20,6 @@ Syntax >> `ตัวแปรที่มารับค่า = input("ข้�
 
 ***
 
-
 ### Convert / Casting type  
 >  คือการกำหนดหรือเปลี่ยนชนิดของข้อมูลที่จัดเก็บ โดยส่วนใหญ่แล้ว  
 >  * int()   
@@ -30,7 +29,7 @@ Syntax >> `ตัวแปรที่มารับค่า = input("ข้�
   * Note : เราสามารถ convert string -> int/float/oct/hex ได้ `แต่เราไม่สามารถ convert จาก type อื่นไปหา type อื่นได้`  
   เช่น ไม่สามารถ covert int -> float หรือ float -> int  
 
-ตัวอย่าง  
+### ตัวอย่างการ `convert` ข้อมูล  
 
     a = "53" #เป็นตัวแปรชนิด String  
     a = int(a) # เปลี่ยนชนิดตัวแปรเป็น integer   
