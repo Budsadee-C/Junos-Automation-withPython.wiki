@@ -10,6 +10,7 @@ Operator นั้นแบ่งได้ออกเป็น 5 ปรเภ�
 ***  
 
   * Comparison Operators เป็น operator ที่เกี่ยวข้องกับการเปรียบเทียบค่าตัวแปรสองค่า อาทิ การเปรียบเทียบว่า มากกว่า/น้อยกว่า/เท่ากัน เป็นต้น  
+    ซึ่งผลลัพธ์ที่ได้นั้นจะเป็นค่า `True` หรือ `False`  
   <img src="https://www.devopsschool.com/blog/wp-content/uploads/2020/08/relational-operator-in-python.png" height="180">  
 
 
