@@ -37,4 +37,8 @@ Syntax >> `ตัวแปรที่มารับค่า = input("ข้�
     b = int("0x12F", base=16) # คำสั่งนี้ต้องการแปลงจากฐาน 16 เป็นฐาน 10  
 
 Note :`0x` เป็น prefix ที่บอกว่าค่าข้อมูลนีจัดอยู่ในรูปฐาน 16 ส่วน ถ้ามี `0o` นำหน้าค่าตัวเลขจะเป็นฐาน 8  
-สามารถศึกษาเพิ่มเติมได้จาก [convert type](https://www.digitalocean.com/community/tutorials/how-to-convert-data-types-in-python-3)
+สามารถศึกษาเพิ่มเติมได้จาก [convert type](https://www.digitalocean.com/community/tutorials/how-to-convert-data-types-in-python-3)  
+
+
+***
+  * [ย้อนกลับหน้า Python ฉบับผู้เริ่มต้น](https://github.com/Budsadee-C/Junos-Automation-withPython/wiki/Python-%E0%B8%89%E0%B8%9A%E0%B8%B1%E0%B8%9A%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B9%80%E0%B8%A3%E0%B8%B4%E0%B9%88%E0%B8%A1%E0%B8%95%E0%B9%89%E0%B8%99#%E0%B9%80%E0%B8%A3%E0%B8%B4%E0%B9%88%E0%B8%A1%E0%B8%95%E0%B9%89%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B9%80%E0%B8%82%E0%B8%B5%E0%B8%A2%E0%B8%99-python)
