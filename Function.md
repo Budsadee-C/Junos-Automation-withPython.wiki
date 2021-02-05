@@ -8,7 +8,7 @@
 
     `addValue(3,5)  `
 
-ตัวอย่าง ฟังก์ชั่นการส่ง message และ พิมพ์ข้อความ  
+### ตัวอย่าง ฟังก์ชั่นการส่ง message และ พิมพ์ข้อความ  
 
     def sendMessage(word):   
       r = requests.post(url, headers=headers, data = {'message':word})  
@@ -18,7 +18,7 @@
 
     sendMessage("Hello world")  
 
-ตัวอย่าง ฟังก์ชั่นการบวกตัวเลข 
+### ตัวอย่าง ฟังก์ชั่นการบวกตัวเลข 
 
     def add_numbers(i1, i2):  
       return i1 + i2  
