@@ -39,6 +39,8 @@
     with StartShell(dev) as ss:  
       ss.run('cli -c "monitor traffic interface fxp0"', this=None, timeout=15)  
 
-ในการแสดงผลลัพธ์ของการ monitor ครั้งนี้จะแสดงข้อมูล interface fxp0 แบบ realtime จนกว่าผู้ใช้จะกด Ctrl+c หรือ ครบเวลา 15 วินาที ถ้าไม่กำหนดเวลา ค่า default จะเป็น 30 วินาที 
+ในการแสดงผลลัพธ์ของการ monitor ครั้งนี้จะแสดงข้อมูล interface fxp0 แบบ realtime จนกว่าผู้ใช้จะกด Ctrl+c หรือ ครบเวลา 15 วินาที ถ้าไม่กำหนดเวลา ค่า default จะเป็น 30 วินาที  
 
- 
+
+***
+  * [ย้อนกลับไปหน้า JunosPyEz](https://github.com/Budsadee-C/Junos-Automation-withPython/wiki/JunosPyEz)
