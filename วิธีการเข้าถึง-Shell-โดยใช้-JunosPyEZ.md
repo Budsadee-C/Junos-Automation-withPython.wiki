@@ -3,10 +3,13 @@
   * `jnpr.junos.utils.start_shell` เป็น `module` ใน JunosPyEZ ที่ไว้สำหรับกำหนด `Class` ที่ใช้การเข้าถึง Shell ซึ่งคลาสนี้เรียกว่า `StartShell`  
   * คลาส StarShell จะสร้าง instant ขึ้นมาเหมือนกับคลาส Device เพื่อเรียกใช้ open(), close() และ run()  
   * Instant ของคลาส `StartShell` นี้ ทำให้ไฟล์ python ที่เราเขียนสามารถดำเนินการคำสั่งผ่านการเชื่อม และการส่งการดำเนินการตอบกลับไป   
-  สามารถศึกษาเพิ่มเติมได้จาก [ที่นี่](https://www.juniper.net/documentation/en_US/junos-pyez/topics/task/program/junos-pyez-program-shell-accessing.html)
 
 
-ตัวอย่างการเข้าถึง shell เพื่อเรียกคำสั่ง show version และ show configuration 
+สามารถศึกษาเพิ่มเติมได้จาก [ที่นี่](https://www.juniper.net/documentation/en_US/junos-pyez/topics/task/program/junos-pyez-program-shell-accessing.html)
+
+***
+
+  ตัวอย่างการเข้าถึง shell เพื่อเรียกคำสั่ง show version และ show configuration 
 
     from pprint import pprint  
     from jnpr.junos import Device  
