@@ -9,7 +9,7 @@
 
 ***
 
-  ตัวอย่างการเข้าถึง shell เพื่อเรียกคำสั่ง show version และ show configuration 
+### ตัวอย่างการเข้าถึง shell เพื่อเรียกคำสั่ง show version และ show configuration 
 
     from pprint import pprint  
     from jnpr.junos import Device  
@@ -24,7 +24,7 @@
     hostname.close()  
     ss.close()  
 
-ตัวอย่างการเรียกใช้ Shell ในการเรียกใช้ request support information และเซฟผลลัพธ์ลงในไฟล์
+### ตัวอย่างการเรียกใช้ Shell ในการเรียกใช้ `request support information` และเซฟผลลัพธ์ลงในไฟล์ `information.txt`
 
     from jnpr.junos import Device  
     from jnpr.junos.utils.start_shell import StartShell  
@@ -34,7 +34,7 @@
     ss.run('cli -c "request support information | save /var/tmp/information.txt"')  
     ss.close()  
 
-ตัวอย่างการเรียกใช้ Shell ในการ monitor interface fxp0 เป็นเวลา 15 วินาที  
+### ตัวอย่างการเรียกใช้ Shell ในการ monitor interface fxp0 เป็นเวลา 15 วินาที  
 
     from jnpr.junos import Device
     from jnpr.junos.utils.start_shell import StartShell  
