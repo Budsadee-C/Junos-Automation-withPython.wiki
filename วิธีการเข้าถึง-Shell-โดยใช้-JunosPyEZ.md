@@ -34,7 +34,7 @@
     ss.run('cli -c "request support information | save /var/tmp/information.txt"')  
     ss.close()  
 
-### ตัวอย่างการเรียกใช้ Shell ในการ monitor interface fxp0 เป็นเวลา 15 วินาที  
+### ตัวอย่างการเรียกใช้ Shell ในการติดตาม traffic ของ interface fxp0 เป็นเวลา 15 วินาที  
 
     from jnpr.junos import Device
     from jnpr.junos.utils.start_shell import StartShell  
@@ -42,7 +42,7 @@
     with StartShell(dev) as ss:  
       ss.run('cli -c "monitor traffic interface fxp0"', this=None, timeout=15)  
 
-ในการแสดงผลลัพธ์ของการ monitor ครั้งนี้จะแสดงข้อมูล interface fxp0 แบบ realtime จนกว่าผู้ใช้จะกด Ctrl+c หรือ ครบเวลา 15 วินาที ถ้าไม่กำหนดเวลา ค่า default จะเป็น 30 วินาที  
+ในการแสดงผลลัพธ์ของการ monitor ครั้งนี้จะแสดงข้อมูล traffic ของ interface fxp0 แบบ real-time จนกว่าผู้ใช้จะกด Ctrl+c หรือ ครบเวลา 15 วินาที ถ้าไม่กำหนดเวลา ค่า default จะเป็น 30 วินาที  
 
 
 ***
