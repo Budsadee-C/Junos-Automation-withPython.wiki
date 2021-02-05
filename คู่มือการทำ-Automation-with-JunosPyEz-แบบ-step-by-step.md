@@ -1,4 +1,4 @@
-###มาเริ่มต้นการทำทีละ step กันเถอะ 
+### มาเริ่มต้นการทำทีละ step กันเถอะ 
 
   * เมื่อได้รับการแจ้งเตือนว่ามี interface เกิด disable ขึ้น เรามาทำให้มัน enable ด้วย junosPyEz กันเถอะ  
 
@@ -22,9 +22,13 @@
 
   5. ทำการ set NETCONF ในตัวอุปกรณ์ Junos รวมถึง virtual device ด้วยคำสั่ง `set netconf ssh` จากนั้นก็ `commit` 
 
-  6. ทำการ set IP address ให้กับ interface ที่ต่อกับสาย console หรือ interface ที่ต่อกับ clound ใน GNS3  
+  6. ทำการ set IP address ให้กับ interface ที่ต่อกับสาย console หรือ interface ที่ต่อกับ clound ใน GNS3 โดยต้องอยู่ในวง lan เดียวกับ client/server  
  
-  7. เขียนไฟล์ Python ลงใน client หรือ Sever โดยในไฟล์ให้มีการรับค่า ip address, username, password จากทางหน้าจอ
+  7. เขียนไฟล์ Python ลงใน client หรือ Sever โดยในไฟล์ให้มีการรับค่า ip address, username, password จากทางหน้าจอ  
+
+>>>> ใส่โค้ด python  
+
+  8. รันไฟล์ python
 
      
 
