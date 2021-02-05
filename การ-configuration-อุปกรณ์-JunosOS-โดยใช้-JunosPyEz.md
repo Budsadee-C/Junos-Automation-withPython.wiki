@@ -1,4 +1,4 @@
-### การ configuration อุปกรณ์ JunosOS โดยใช้ JUnosPyEz  
+### การ configuration อุปกรณ์ JunosOS โดยใช้ JunosPyEz  
 
   *  เราจะดำเนินการโดยใช้ `jnpr.junos.utils.config.Config` เป็นตัวเขียนการ Configuration แบบไม่มีโครงสร้าง ซึ่งข้อมูลการ config นี้จะอยู่ในรูปแบบของ text,Junos XML หรือ JSON
   *  ในการสร้าง Configuration แบบไม่มีโครงสร้าง จะต้องทำการเลือก format ในการ config นี้ได้เพียง 1 format เท่านั้นและต้องเขียนให้ถูกหลักไวยกรณ์ของ format นั้นด้วย  
