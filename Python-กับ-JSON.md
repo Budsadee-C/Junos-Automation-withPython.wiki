@@ -12,7 +12,7 @@
 
     x =  '{ "name":"John", "age":30, "city":"New York"}'  
 
-ตัวอย่างการนำไปใช้ โดยใช้การ parse ค่า x ซึ่งถูกกำหนดในรูปแบบ json
+### ตัวอย่างการนำไปใช้ โดยใช้การ parse ค่า x ซึ่งถูกกำหนดในรูปแบบ json
 
     import json  
     x =  '{ "name":"John", "age":30, "city":"New York"}'  
@@ -23,7 +23,7 @@
 
     30  
 
-ตัวอย่างการนำไปใช้ จาก python object ไปอยุ่ในรูปแบบ json โดยใช้ฟังก์ชั่น dump  
+### ตัวอย่างการนำไปใช้ จาก python object ไปอยุ่ในรูปแบบ json โดยใช้ฟังก์ชั่น dump  
 
     import json  
     # a Python object (dict):  
