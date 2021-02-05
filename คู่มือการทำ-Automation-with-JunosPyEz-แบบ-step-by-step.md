@@ -11,4 +11,6 @@
 
      โดยใช้คำสั่ง `pip install + ชื่อของ library` ที่ต้องการลง  
 
-  4. 
+  4. ต่ออุปกรณ์ Junos กับเครื่อง client ผ่านทางสาย serial console หรือใช้อุปกรณ์ junos ในรูปแบบ Virtual Device ผ่านทาง [GNS3](https://gns3.com/)  
+
+     
