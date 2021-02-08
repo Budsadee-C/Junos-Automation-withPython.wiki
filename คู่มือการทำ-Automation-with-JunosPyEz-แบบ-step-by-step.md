@@ -26,8 +26,6 @@
  
   7. เขียนไฟล์ Python ลงใน client หรือ Sever โดยในไฟล์ให้มีการรับค่า ip address, username, password จากทางหน้าจอ  
 
->>>> ใส่โค้ด python  
-
   8. ทำการเซฟและรันไฟล์ python ที่เครื่อง client หรือ server
 
      
